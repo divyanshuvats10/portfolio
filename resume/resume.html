@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<!--
+  Source for public/resume.pdf. Edit this file, then rebuild the PDF from the repo root:
+    "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless --no-pdf-header-footer --print-to-pdf=public/resume.pdf resume/resume.html
+  Keep it to one US Letter page.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Divyanshu Vats — Résumé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=block" rel="stylesheet">
+<style>
+  @page { size: Letter; margin: 0.42in 0.48in 0.38in; }
+  :root { --navy: #1d3a63; --ink: #111; --muted: #666; --link: #1d4f91; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Source Serif 4", Cambria, Georgia, serif; font-size: 9.8pt; line-height: 1.28; color: var(--ink); }
+  a { color: inherit; text-decoration: none; }
+
+  header h1 { margin: 0 0 3pt; font-size: 25pt; line-height: 1.05; color: var(--navy); font-weight: 700; letter-spacing: -0.2pt; }
+  .contact { display: flex; flex-wrap: wrap; align-items: center; gap: 2pt 0; font-size: 9.6pt; font-weight: 600; color: var(--navy); }
+  .contact span, .contact a { display: inline-flex; align-items: center; gap: 3.5pt; }
+  .contact .sep { color: #999; font-weight: 400; margin: 0 7pt; }
+  .contact .plain { color: var(--ink); }
+  .contact svg { width: 9.5pt; height: 9.5pt; fill: currentColor; flex: none; }
+  .contact .row { display: flex; flex-wrap: wrap; align-items: center; width: 100%; }
+
+  h2 { margin: 7pt 0 3pt; padding-bottom: 1pt; font-size: 12.4pt; color: var(--navy); font-weight: 700; border-bottom: 0.8pt solid var(--navy); }
+  .entry { margin-bottom: 3.6pt; break-inside: avoid; }
+  .head { display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; }
+  .head .title { font-weight: 700; }
+  .head .title .org { font-weight: 400; }
+  .head .date { font-style: italic; color: var(--muted); white-space: nowrap; }
+  .links { font-weight: 400; font-size: 9pt; margin-left: 6pt; }
+  .links a { color: var(--link); }
+  .links a + a::before { content: "|"; color: #aaa; margin: 0 4pt; }
+  ul { margin: 1pt 0 0; padding-left: 14pt; }
+  li { margin: 0.6pt 0; padding-left: 1pt; }
+  .tools { margin: 1pt 0 0 14pt; font-style: italic; color: var(--muted); font-size: 9.3pt; }
+  .skills p { margin: 1.2pt 0; }
+  .skills b { font-weight: 700; }
+  .edu-detail { margin: 0 0 1.5pt 14pt; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Divyanshu Vats</h1>
+  <div class="contact">
+    <div class="row">
+      <span class="plain"><svg viewBox="0 0 384 512"><path d="M172 501C27 291 0 269 0 192 0 86 86 0 192 0s192 86 192 192c0 77-27 99-172 309a24 24 0 0 1-40 0zm20-229a80 80 0 1 0 0-160 80 80 0 0 0 0 160z"/></svg>Karnal, Haryana</span>
+      <span class="sep">|</span>
+      <a href="mailto:divyanshuvats1006@gmail.com"><svg viewBox="0 0 512 512"><path d="M64 96h384a48 48 0 0 1 48 48v224a48 48 0 0 1-48 48H64a48 48 0 0 1-48-48V144a48 48 0 0 1 48-48zm0 48v13l192 120 192-120v-13H64zm384 69L256 333 64 213v155h384V213z"/></svg>divyanshuvats1006@gmail.com</a>
+      <span class="sep">|</span>
+      <a href="tel:+918278478622"><svg viewBox="0 0 512 512"><path d="M497 361l-110-47a24 24 0 0 0-28 7l-49 60A371 371 0 0 1 133 204l60-49a24 24 0 0 0 7-28L153 17a24 24 0 0 0-28-14L23 27A24 24 0 0 0 4 50c0 254 206 460 460 460a24 24 0 0 0 23-19l24-102a24 24 0 0 0-14-28z"/></svg>+91 82784 78622</a>
+    </div>
+    <div class="row">
+      <a href="https://divyanshu-vats.vercel.app"><svg viewBox="0 0 512 512"><path d="M256 8a248 248 0 1 0 0 496 248 248 0 0 0 0-496zm164 152h-73a387 387 0 0 0-31-98 201 201 0 0 1 104 98zM256 56c18 20 41 61 52 104H204c11-43 34-84 52-104zM60 288a197 197 0 0 1 0-64h82a520 520 0 0 0 0 64H60zm32 64h73c7 36 18 70 31 98a201 201 0 0 1-104-98zm73-192H92a201 201 0 0 1 104-98c-13 28-24 62-31 98zm91 296c-18-20-41-61-52-104h104c-11 43-34 84-52 104zm60-152H196a456 456 0 0 1 0-64h120a456 456 0 0 1 0 64zm6 146c13-28 24-62 31-98h73a201 201 0 0 1-104 98zm48-146a520 520 0 0 0 0-64h82a197 197 0 0 1 0 64h-82z"/></svg>divyanshu-vats.vercel.app</a>
+      <span class="sep">|</span>
+      <a href="https://www.linkedin.com/in/divyanshuvats-/"><svg viewBox="0 0 448 512"><path d="M416 32H32A32 32 0 0 0 0 64v384a32 32 0 0 0 32 32h384a32 32 0 0 0 32-32V64a32 32 0 0 0-32-32zM135 416H69V202h66v214zM102 173a38 38 0 1 1 0-77 38 38 0 0 1 0 77zm282 243h-66V312c0-25 0-57-35-57s-40 27-40 55v106h-66V202h63v29h1c9-17 31-35 63-35 67 0 80 44 80 102v118z"/></svg>linkedin.com/in/divyanshuvats-</a>
+      <span class="sep">|</span>
+      <a href="https://github.com/divyanshuvats10"><svg viewBox="0 0 496 512"><path d="M165 397c0 2-2 4-6 4-4 0-7-1-7-4 0-2 3-4 6-4 4 0 7 2 7 4zm-37-6c-1 2 2 5 5 6 4 1 7 0 8-2s-2-5-5-6c-4-1-7 0-8 2zm53-2c-4 1-6 3-6 6 1 2 4 3 8 2s6-3 6-5c-1-2-4-4-8-3zM245 8C106 8 0 114 0 253c0 111 70 206 170 239 13 2 17-6 17-12v-61s-70 15-85-30c0 0-11-29-28-36 0 0-23-16 2-16 0 0 25 2 39 26 22 39 59 28 73 21 2-16 9-28 16-34-56-6-112-14-112-110 0-27 7-41 23-58-3-7-11-33 2-67 21-7 69 27 69 27a237 237 0 0 1 126 0s48-34 69-27c14 34 5 60 3 67 16 17 25 31 25 58 0 96-58 104-114 110 9 8 17 23 17 46v84c0 6 4 14 17 12 100-33 168-128 168-239C494 114 383 8 245 8z"/></svg>github.com/divyanshuvats10</a>
+    </div>
+  </div>
+</header>
+
+<section class="skills">
+  <h2>Skills</h2>
+  <p><b>Languages:</b> Java, Python, TypeScript, JavaScript, C++, C, PHP</p>
+  <p><b>Frameworks and Libraries:</b> Spring Boot, React, Angular, Node.js, Express, Flask, Django, Tailwind CSS, scikit-learn</p>
+  <p><b>Data and DevOps:</b> PostgreSQL, MongoDB, MySQL, Redis, Kafka, Docker, Kubernetes, Jenkins, AWS, Git</p>
+  <p><b>Soft Skills:</b> Problem-Solving, Team Player, Quick Learner, Adaptability</p>
+</section>
+
+<section>
+  <h2>Projects</h2>
+
+  <div class="entry">
+    <div class="head">
+      <span class="title">PhishCease<span class="links"><a href="https://phishing-detection-sysetm.vercel.app">Live demo</a><a href="https://github.com/divyanshuvats10/phishing_detection_sysetm">GitHub</a></span></span>
+      <span class="date">May 2026</span>
+    </div>
+    <ul>
+      <li>Scores URLs, emails and SMS for phishing with trained ML models, VirusTotal lookups and AI explanations</li>
+      <li>Email classifier (TF-IDF + Logistic Regression) on 207k emails: <b>98.4% accuracy</b>, 0.983 F1, 1.7% false positives</li>
+      <li>Four Docker services (React, Node.js, Flask ML, MongoDB); a Gmail worker emails back threat reports</li>
+    </ul>
+    <div class="tools">Tools Used: React, Node.js, Express, Python, Flask, scikit-learn, MongoDB, Docker, VirusTotal API</div>
+  </div>
+
+  <div class="entry">
+    <div class="head">
+      <span class="title">Link Shortener<span class="links"><a href="https://github.com/divyanshuvats10/link-shortener">GitHub</a></span></span>
+      <span class="date">December 2026</span>
+    </div>
+    <ul>
+      <li>Spring Boot 3 / Java 21 URL shortener with PostgreSQL, a Redis cache and hourly Kafka click analytics</li>
+      <li>Load-tested with k6 at 2,000 RPS: the Redis cache cut p95 redirect latency from 180 ms to <b>10.7 ms (17× lower)</b></li>
+      <li>Per-API-key rate limiting with a Redis token bucket in Lua; integration tests on Testcontainers</li>
+    </ul>
+    <div class="tools">Tools Used: Java 21, Spring Boot 3, PostgreSQL, Redis, Kafka, k6, Testcontainers, Docker</div>
+  </div>
+
+  <div class="entry">
+    <div class="head">
+      <span class="title">ClassAid<span class="links"><a href="https://classaid2-0.vercel.app">Live demo</a><a href="https://github.com/divyanshuvats10/classaid2.0">GitHub</a></span></span>
+      <span class="date">February 2026</span>
+    </div>
+    <ul>
+      <li>Campus facilities app where students report broken items on a room map; <b>31 typed REST endpoints</b></li>
+      <li>Role-based access (Admin, Worker, Student, Teacher) with sessions; drag-and-drop room layout editor</li>
+      <li>Live on Vercel and Render with one-click guest login per role; Jenkins CI and Kubernetes versions too</li>
+    </ul>
+    <div class="tools">Tools Used: TypeScript, React, Express, MongoDB, Tailwind CSS, Jenkins, Kubernetes</div>
+  </div>
+
+  <div class="entry">
+    <div class="head">
+      <span class="title">Crmora<span class="links"><a href="https://mini-crm-two-chi.vercel.app">Live demo</a><a href="https://github.com/divyanshuvats10/mini-CRM-project">GitHub</a></span></span>
+      <span class="date">June 2025</span>
+    </div>
+    <ul>
+      <li>Mini CRM where Gemini turns a plain-English audience into segment rules and drafts campaign messages</li>
+      <li>Async writes via Redis Streams with retries and acks, falling back to MongoDB when Redis is down</li>
+      <li>Customer health tiers, a 30-day analytics dashboard, CSV export and a one-click demo with seeded data</li>
+    </ul>
+    <div class="tools">Tools Used: React, Node.js, Express, MongoDB, Redis Streams, Gemini API, Google OAuth</div>
+  </div>
+</section>
+
+<section>
+  <h2>Summer Training</h2>
+  <div class="entry">
+    <div class="head">
+      <span class="title">Complete Interview Preparation<span class="org">, GeeksForGeeks</span></span>
+      <span class="date">June – July 2024</span>
+    </div>
+    <ul>
+      <li>Studied DSA, system design and core CS for interviews; built a Sudoku Solver as the course project</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Extracurricular</h2>
+  <div class="entry">
+    <div class="head">
+      <span class="title">Smart India Hackathon<span class="org">, LPU</span><span class="links"><a href="https://github.com/divyanshuvats10/Kisaan2Bazaar">GitHub</a></span></span>
+      <span class="date">August 2024</span>
+    </div>
+    <ul>
+      <li>Built Kisaan2Bazaar, a marketplace where farmers list products and sell directly to consumers</li>
+    </ul>
+    <div class="tools">Tools Used: React, Node.js, MongoDB, JavaScript, HTML, CSS</div>
+  </div>
+</section>
+
+<section>
+  <h2>Achievements</h2>
+  <ul>
+    <li>One of the Dean's top 10% students, September 2024, for academic performance and extracurricular activities</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="head"><span class="title">Lovely Professional University, Punjab, India<span class="org">, B.Tech CSE · CGPA 8.36</span></span><span class="date">August 2022 – June 2026</span></div>
+  </div>
+  <div class="entry">
+    <div class="head"><span class="title">St Theresa's Convent School, Karnal, Haryana<span class="org">, Intermediate · 90.4%</span></span><span class="date">April 2021 – March 2022</span></div>
+  </div>
+  <div class="entry">
+    <div class="head"><span class="title">Delhi Public School, Karnal, Haryana<span class="org">, Matriculation · 93.3%</span></span><span class="date">April 2019 – March 2020</span></div>
+  </div>
+</section>
+</body>
+</html>
