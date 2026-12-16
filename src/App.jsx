@@ -86,9 +86,8 @@ function Project({ p, i }) {
   return (
     <article className="project reveal" id={p.id}>
       <div className="project-meta">
-        <span className="mono label">
-          {String(i + 1).padStart(2, "0")} / {p.year}
-        </span>
+        <span className="project-num" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+        <span className="mono label">{p.year}</span>
         <span className="mono label muted">{p.kind}</span>
       </div>
       <div className="project-body">
