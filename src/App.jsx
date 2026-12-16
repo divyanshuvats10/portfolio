@@ -128,13 +128,12 @@ function Project({ p, i }) {
         </div>
       </div>
       <div className="project-visual">
-        {p.image ? (
+        {p.image && (
           <a href={p.live || p.code} target="_blank" rel="noreferrer" className="shot" tabIndex={-1}>
             <img src={p.image} alt={`${p.name} screenshot`} loading="lazy" width="1440" height="900" />
           </a>
-        ) : (
-          p.chart && <LatencyChart chart={p.chart} />
         )}
+        {p.chart && <LatencyChart chart={p.chart} />}
       </div>
     </article>
   );

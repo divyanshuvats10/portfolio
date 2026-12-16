@@ -40,7 +40,7 @@ export const projects = [
     stack: ["React", "Node.js", "Express", "Python", "Flask", "scikit-learn", "MongoDB", "Docker", "VirusTotal API"],
     live: "https://phishing-detection-sysetm.vercel.app",
     code: "https://github.com/divyanshuvats10/phishing_detection_sysetm",
-    image: "/images/phishing_detection_sysetm.png",
+    image: "/images/phishcease.png",
   },
   {
     id: "shortener",
@@ -62,6 +62,7 @@ export const projects = [
     ],
     stack: ["Java 21", "Spring Boot 3", "PostgreSQL", "Redis", "Kafka", "k6", "Testcontainers", "Docker"],
     code: "https://github.com/divyanshuvats10/link-shortener",
+    image: "/images/link-shortener.png",
     chart: {
       title: "Redirect p95 latency at 2,000 RPS",
       unit: "ms",
@@ -95,7 +96,7 @@ export const projects = [
       { label: "Kubernetes", href: "https://github.com/divyanshuvats10/ClassAid_Kubernetes" },
       { label: "Jenkins", href: "https://github.com/divyanshuvats10/ClassAid_jenkins" },
     ],
-    image: "/images/classaid2.0.png",
+    image: "/images/classaid.png",
   },
   {
     id: "crmora",
@@ -116,27 +117,12 @@ export const projects = [
     stack: ["React 19", "Node.js", "Express", "Redis Streams", "MongoDB", "Gemini", "Passport.js"],
     live: "https://mini-crm-two-chi.vercel.app",
     code: "https://github.com/divyanshuvats10/mini-CRM-project",
-    image: "/images/mini-CRM-project.png",
-  },
-  {
-    id: "kisaan2bazaar",
-    name: "Kisaan2Bazaar",
-    year: "2024",
-    kind: "Hackathon · Marketplace",
-    summary:
-      "A farm-to-consumer marketplace built for Smart India Hackathon 2024: farmers list produce with photos and sell directly, without a middleman.",
-    points: [
-      "Separate buyer and seller accounts, each with its own dashboard and database.",
-      "Seller listings, buyer cart and orders, category search, and a weather page for farmers.",
-    ],
-    metrics: [{ value: "SIH", label: "2024 internal round" }],
-    stack: ["JavaScript", "Bootstrap", "Node.js", "Express", "MongoDB"],
-    code: "https://github.com/divyanshuvats10/Kisaan2Bazaar",
-    image: "/images/Kisaan2Bazaar.png",
+    image: "/images/crmora.png",
   },
 ];
 
 export const earlierWork = [
+  { name: "Kisaan2Bazaar", note: "Farm-to-consumer marketplace, SIH 2024", href: "https://github.com/divyanshuvats10/Kisaan2Bazaar" },
   { name: "Expenz", note: "Expense tracker", href: "https://github.com/divyanshuvats10/Expenz" },
   { name: "YouTube clone", note: "React frontend + Node backend", href: "https://github.com/divyanshuvats10/yt_frontend" },
   { name: "NeetCode submissions", note: "DSA practice log", href: "https://github.com/divyanshuvats10/neetcode-submissions" },
@@ -155,7 +141,7 @@ export const skills = [
     { name: "PHP", icon: "php" },
   ] },
   { group: "Frontend", items: [
-    { name: "React", icon: "react", used: "4 projects" },
+    { name: "React", icon: "react", used: "PhishCease, ClassAid, Crmora" },
     { name: "Angular", icon: "angular" },
     { name: "Tailwind CSS", icon: "tailwindcss", used: "PhishCease, ClassAid" },
     { name: "Vite", icon: "vite", used: "ClassAid, Crmora" },
