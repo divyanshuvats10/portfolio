@@ -91,6 +91,7 @@ export const projects = [
       { value: "60", label: "blocks seeded" },
     ],
     stack: ["TypeScript", "React 19", "Express 5", "MongoDB", "Tailwind", "Jenkins", "Kubernetes"],
+    live: "https://classaid2-0.vercel.app",
     code: "https://github.com/divyanshuvats10/classaid2.0",
     extraLinks: [
       { label: "Kubernetes", href: "https://github.com/divyanshuvats10/ClassAid_Kubernetes" },
