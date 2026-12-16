@@ -142,12 +142,55 @@ export const earlierWork = [
   { name: "NeetCode submissions", note: "DSA practice log", href: "https://github.com/divyanshuvats10/neetcode-submissions" },
 ];
 
+// icon = file name in public/icons/stack (no extension); badge = text shown when there is no icon.
+// used = projects on this page that use it, shown on the tile.
 export const skills = [
-  { group: "Languages", items: ["Java", "Python", "TypeScript", "JavaScript", "C++", "C", "PHP"] },
-  { group: "Frontend", items: ["React", "Angular", "Tailwind CSS", "Vite", "HTML / CSS"] },
-  { group: "Backend & data", items: ["Node.js", "Express", "Spring Boot", "Django", "Flask", "MongoDB", "PostgreSQL", "MySQL", "Redis", "Kafka"] },
-  { group: "ML", items: ["scikit-learn", "Pandas", "NumPy", "TF-IDF pipelines", "Model evaluation"] },
-  { group: "DevOps & cloud", items: ["Docker", "Kubernetes", "Jenkins", "AWS", "Vercel", "k6 load testing", "Git"] },
+  { group: "Languages", items: [
+    { name: "Java", icon: "openjdk", used: "Link Shortener" },
+    { name: "Python", icon: "python", used: "PhishCease" },
+    { name: "TypeScript", icon: "typescript", used: "ClassAid" },
+    { name: "JavaScript", icon: "javascript", used: "Crmora, Kisaan2Bazaar" },
+    { name: "C++", icon: "cplusplus", used: "DSA practice" },
+    { name: "C", icon: "c" },
+    { name: "PHP", icon: "php" },
+  ] },
+  { group: "Frontend", items: [
+    { name: "React", icon: "react", used: "4 projects" },
+    { name: "Angular", icon: "angular" },
+    { name: "Tailwind CSS", icon: "tailwindcss", used: "PhishCease, ClassAid" },
+    { name: "Vite", icon: "vite", used: "ClassAid, Crmora" },
+    { name: "HTML", icon: "html5" },
+    { name: "CSS", icon: "css" },
+  ] },
+  { group: "Backend", items: [
+    { name: "Node.js", icon: "nodedotjs", used: "4 projects" },
+    { name: "Express", icon: "express", used: "PhishCease, ClassAid" },
+    { name: "Spring Boot", icon: "springboot", used: "Link Shortener" },
+    { name: "Flask", icon: "flask", used: "PhishCease" },
+    { name: "Django", icon: "django" },
+  ] },
+  { group: "Data", items: [
+    { name: "MongoDB", icon: "mongodb", used: "4 projects" },
+    { name: "PostgreSQL", icon: "postgresql", used: "Link Shortener" },
+    { name: "Redis", icon: "redis", used: "Shortener, Crmora" },
+    { name: "Kafka", icon: "apachekafka", used: "Link Shortener" },
+    { name: "MySQL", icon: "mysql" },
+  ] },
+  { group: "ML & AI", items: [
+    { name: "scikit-learn", icon: "scikitlearn", used: "PhishCease" },
+    { name: "Pandas", icon: "pandas", used: "PhishCease" },
+    { name: "NumPy", icon: "numpy", used: "PhishCease" },
+    { name: "Gemini API", icon: "googlegemini", used: "Crmora" },
+  ] },
+  { group: "DevOps & cloud", items: [
+    { name: "Docker", icon: "docker", used: "PhishCease, Shortener" },
+    { name: "Kubernetes", icon: "kubernetes", used: "ClassAid" },
+    { name: "Jenkins", icon: "jenkins", used: "ClassAid" },
+    { name: "AWS", badge: "AWS" },
+    { name: "Vercel", icon: "vercel", used: "PhishCease, Crmora" },
+    { name: "k6", icon: "k6", used: "Link Shortener" },
+    { name: "Git", icon: "git" },
+  ] },
 ];
 
 export const timeline = [

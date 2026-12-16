@@ -140,6 +140,53 @@ function Project({ p, i }) {
   );
 }
 
+function Toolkit() {
+  const [filter, setFilter] = useState("All");
+  const total = skills.reduce((n, g) => n + g.items.length, 0);
+  return (
+    <div className="toolkit reveal">
+      <div className="tk-filters" role="group" aria-label="Spotlight a layer of the stack">
+        {["All", ...skills.map((g) => g.group)].map((f) => (
+          <button
+            key={f}
+            type="button"
+            className={`tk-pill ${filter === f ? "is-on" : ""}`}
+            aria-pressed={filter === f}
+            onClick={() => setFilter(f)}
+          >
+            {f}
+            <span className="mono">
+              {f === "All" ? total : skills.find((g) => g.group === f).items.length}
+            </span>
+          </button>
+        ))}
+      </div>
+      <ul className="tk-grid">
+        {skills.flatMap((g) =>
+          g.items.map((s) => {
+            const dim = filter !== "All" && filter !== g.group;
+            return (
+              <li key={s.name} className={`tk-tile ${dim ? "is-dim" : ""}`}>
+                <span className="tk-icon" aria-hidden="true">
+                  {s.icon ? (
+                    <img src={`/icons/stack/${s.icon}.svg`} alt="" width="26" height="26" loading="lazy" />
+                  ) : (
+                    <span className="tk-badge mono">{s.badge}</span>
+                  )}
+                </span>
+                <span className="tk-text">
+                  <span className="tk-name">{s.name}</span>
+                  <span className="tk-used mono">{s.used || g.group}</span>
+                </span>
+              </li>
+            );
+          })
+        )}
+      </ul>
+    </div>
+  );
+}
+
 export default function App() {
   const active = useActiveSection();
   useReveal();
@@ -219,19 +266,8 @@ export default function App() {
         </section>
 
         <section id="skills" className="section">
-          <SectionHead index="02" title="Toolkit" note="What I've shipped with, grouped by where it sits in the stack." />
-          <div className="skills reveal">
-            {skills.map((g) => (
-              <div key={g.group} className="skill-group">
-                <h3 className="mono label">{g.group}</h3>
-                <ul>
-                  {g.items.map((s) => (
-                    <li key={s}>{s}</li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
+          <SectionHead index="02" title="Toolkit" note="Tools I've shipped with. Pick a layer to spotlight it; each tile says where I used it." />
+          <Toolkit />
         </section>
 
         <section id="journey" className="section">
@@ -264,20 +300,40 @@ export default function App() {
               <img src={portrait} alt="Portrait of Divyanshu Vats" loading="lazy" />
             </figure>
             <div className="about-text">
+              <p className="about-lead">
+                I'm an aspiring software engineer who enjoys the backend side of things: APIs, data models, caches
+                and queues, and the question of what happens when real traffic arrives.
+              </p>
               <p>
                 I graduated from Lovely Professional University in 2026 with a B.Tech in Computer Science (CGPA
-                8.36) and a spot on the Dean's list for the top 10% of students.
+                8.36, Dean's list top 10%). Along the way I've built across the stack: React and TypeScript on the
+                front, Node.js, Spring Boot and Flask services behind it, and MongoDB, PostgreSQL, Redis and Kafka
+                underneath.
               </p>
               <p>
-                Most of my projects start as a working app and then get a second pass: a proper README, an
-                architecture diagram, tests, Docker, and a measurement. PhishCease's classifier was chosen on a
-                validation split and scored once on held-out data. The link shortener was load-tested with and
-                without its cache to show exactly what Redis buys.
+                I care about engineering you can verify. PhishCease's classifier was chosen on a validation split
+                and scored once on 41k held-out emails. The link shortener was load-tested at 2,000 requests a
+                second, with and without Redis, to show exactly what the cache buys. My recent projects each ship
+                with a README, an architecture diagram, seed data and the numbers behind them.
               </p>
-              <p>
-                I'm looking for a team where I can own features end to end, from the API and data model to the
-                interface people use.
-              </p>
+              <dl className="about-spec">
+                <div>
+                  <dt className="mono label">Focus</dt>
+                  <dd>Backend and full-stack engineering</dd>
+                </div>
+                <div>
+                  <dt className="mono label">Exploring</dt>
+                  <dd>System design, event streaming, ML in production</dd>
+                </div>
+                <div>
+                  <dt className="mono label">Looking for</dt>
+                  <dd>A software engineering role where I can own features end to end</dd>
+                </div>
+                <div>
+                  <dt className="mono label">Practice</dt>
+                  <dd>150+ LeetCode problems, GfG interview prep</dd>
+                </div>
+              </dl>
             </div>
           </div>
         </section>
